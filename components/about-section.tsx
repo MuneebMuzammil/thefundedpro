@@ -89,10 +89,12 @@ const StatItem = memo(({ stat }: { stat: StatData }) => {
           className={`h-7 w-7 sm:h-8 sm:w-8 ${stat.color} mx-auto transition-transform duration-300 ease-in-out group-hover:scale-110`}
         />
       </div>
-      <h3 className="mb-2 text-2xl font-bold text-white sm:text-3xl">
+      <h3 className="mb-2 text-2xl font-bold break-words hyphens-none text-white sm:text-3xl">
         {stat.value}
       </h3>
-      <p className="text-xs text-gray-300 sm:text-sm">{stat.label}</p>
+      <p className="text-xs break-words hyphens-none text-gray-300 sm:text-sm">
+        {stat.label}
+      </p>
     </article>
   );
 });
@@ -110,10 +112,12 @@ const ValueItem = memo(({ value }: { value: ValueData }) => {
       >
         <IconComponent className={`h-7 w-7 sm:h-8 sm:w-8 ${value.iconColor}`} />
       </div>
-      <h4 className="mb-2 text-lg font-semibold text-white sm:mb-3 sm:text-xl">
+      <h4 className="mb-2 text-lg font-semibold break-words hyphens-none text-white sm:mb-3 sm:text-xl">
         {value.title}
       </h4>
-      <p className="text-sm text-gray-300 sm:text-base">{value.description}</p>
+      <p className="text-sm break-words hyphens-none text-gray-300 sm:text-base">
+        {value.description}
+      </p>
     </div>
   );
 });
@@ -134,13 +138,13 @@ const CEOSection = memo(() => (
       />
     </div>
     <div className="min-w-0 flex-1 space-y-3 text-center lg:text-left">
-      <p className="text-lg leading-relaxed text-gray-300">
+      <p className="text-lg leading-relaxed break-words hyphens-none text-gray-300">
         Founded by{' '}
         <span className="text-brand-cyan font-semibold">Destiny Isibor</span>,
         FundedPro is redefining proprietary trading with trader-first funding
         models.
       </p>
-      <p className="text-brand-gold text-lg font-medium text-gray-300 italic">
+      <p className="text-brand-gold text-lg font-medium break-words hyphens-none text-gray-300 italic">
         "Empowering traders to turn talent into success is what drives us every
         day."
       </p>
@@ -156,7 +160,7 @@ const MissionSection = memo(() => (
     <h3 className="font-display mb-3 text-xl font-bold text-white sm:mb-4 sm:text-2xl">
       Our Mission
     </h3>
-    <p className="leading-relaxed text-gray-300">
+    <p className="leading-relaxed break-words hyphens-none text-gray-300">
       To democratize access to trading capital and create opportunities for
       skilled traders to build sustainable, profitable careers in financial
       markets.

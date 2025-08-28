@@ -34,17 +34,12 @@ const FAQ_DATA: FAQ[] = [
   {
     question: 'What are the account sizes available?',
     answer:
-      'We offer three account tiers: $10,000 (Starter), $25,000 (Professional), and $50,000 (Expert) to suit different experience levels and trading styles. Each tier comes with progressively better benefits and profit splits.',
-  },
-  {
-    question: 'What happens if I fail the challenge?',
-    answer:
-      "Don't worry! Our $10K challenge comes with a free 50% retry option. Plus, with our extended 100-day period and 10% drawdown allowance, you have much better chances of success compared to other firms.",
+      'We offer account sizes ranging from $6,000 (minimum) to $200,000 (maximum) to suit different experience levels and trading styles. Each tier comes with progressively better benefits and profit splits.',
   },
   {
     question: 'How do withdrawals work?',
     answer:
-      'Challenge account holders receive full fee refunds upon success, then move to funded status with regular withdrawal schedules. Funded traders can withdraw profits weekly with no minimum withdrawal amounts.',
+      'We have weekly, biweekly and monthly withdrawals options. Challenge account holders receive full fee refunds upon success, then move to funded status with regular withdrawal schedules. Funded traders can withdraw profits with no minimum withdrawal amounts.',
   },
   {
     question: 'What trading platforms do you support?',
@@ -97,11 +92,11 @@ export function FAQSection() {
             aria-label={`Question: ${faq.question}`}
             className="hover:text-brand-cyan focus-visible:ring-brand-cyan/40 rounded-lg px-4 py-4 text-left text-white transition-colors duration-200 hover:no-underline focus-visible:ring-2 focus-visible:outline-none sm:px-6"
           >
-            <span className="text-base font-semibold sm:text-lg">
+            <span className="text-base font-semibold break-words hyphens-none sm:text-lg">
               {faq.question}
             </span>
           </AccordionTrigger>
-          <AccordionContent className="px-4 pb-4 text-sm leading-relaxed text-gray-300 sm:px-6 sm:text-base">
+          <AccordionContent className="px-4 pb-4 text-sm leading-relaxed break-words hyphens-none text-gray-300 sm:px-6 sm:text-base">
             {faq.answer}
           </AccordionContent>
         </AccordionItem>

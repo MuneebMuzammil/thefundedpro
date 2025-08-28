@@ -24,7 +24,7 @@ const FAQ_DATA = [
   {
     question: 'How long is the evaluation period?',
     answer:
-      "Our challenge accounts offer a 100-day evaluation period - that's 3x longer than most competitors who only provide 30-60 days. This extended timeframe gives you more confidence to develop and refine your trading strategy.",
+      "Our challenge accounts offer a unlimited day evaluation period that's 3x longer than most competitors who only provide 30-60 days. This extended timeframe gives you more confidence to develop and refine your trading strategy.",
   },
   {
     question: 'What profit splits do you offer?',
@@ -34,17 +34,12 @@ const FAQ_DATA = [
   {
     question: 'What are the account sizes available?',
     answer:
-      'We offer three account tiers: $10,000 (Starter), $25,000 (Professional), and $50,000 (Expert) to suit different experience levels and trading styles. Each tier comes with progressively better benefits and profit splits.',
-  },
-  {
-    question: 'What happens if I fail the challenge?',
-    answer:
-      "Don't worry! Our $10K challenge comes with a free 50% retry option. Plus, with our extended 100-day period and 10% drawdown allowance, you have much better chances of success compared to other firms.",
+      'We offer account sizes ranging from $6,000 (minimum) to $200,000 (maximum) to suit different experience levels and trading styles. Each tier comes with progressively better benefits and profit splits.',
   },
   {
     question: 'How do withdrawals work?',
     answer:
-      'Challenge account holders receive full fee refunds upon success, then move to funded status with regular withdrawal schedules. Funded traders can withdraw profits weekly with no minimum withdrawal amounts.',
+      'We have weekly, biweekly and monthly withdrawals options. Challenge account holders receive full fee refunds upon success, then move to funded status with regular withdrawal schedules. Funded traders can withdraw profits with no minimum withdrawal amounts.',
   },
   {
     question: 'What trading platforms do you support?',

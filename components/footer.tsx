@@ -18,8 +18,8 @@ const COMPANY_INFO = {
     'Empowering promising traders worldwide with extended evaluation periods, industry-leading profit splits, and advanced technology.',
   email: 'support@thefundedpro.com',
   address: {
-    line1: 'Commercial Center, Level 2',
-    line2: 'Rodney Bay, St. Lucia',
+    line1: 'Ground Floor The South Bay Rodney Village',
+    line2: 'Rodney Bay Gros-Islet, Saint Lucia, Laborie, St. Lucia',
   },
 } as const;
 

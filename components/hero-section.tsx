@@ -117,10 +117,10 @@ const StatCard = memo(
       <Icon
         className={`h-5 w-5 sm:h-6 sm:w-6 md:h-8 md:w-8 ${iconColor} mx-auto mb-2 sm:mb-3`}
       />
-      <div className="text-lg leading-tight font-bold text-white sm:text-xl md:text-2xl">
+      <div className="text-lg leading-tight font-bold break-words hyphens-none text-white sm:text-xl md:text-2xl">
         {value}
       </div>
-      <div className="text-xs leading-tight text-gray-300 sm:text-sm">
+      <div className="text-xs leading-tight break-words hyphens-none text-gray-300 sm:text-sm">
         {label}
       </div>
     </div>
@@ -258,7 +258,7 @@ const TrustBoxWidget = memo(() => {
           <div className="trustpilot-widget-placeholder">
             <div className="flex items-center justify-center space-x-2">
               <div className="border-brand-cyan h-4 w-4 animate-spin rounded-full border-2 border-t-transparent"></div>
-              <span className="text-sm text-gray-400">
+              <span className="text-sm break-words hyphens-none text-gray-400">
                 Initializing TrustBox...
               </span>
             </div>
@@ -283,10 +283,10 @@ const TrustBoxWidget = memo(() => {
                 <span className="text-sm font-bold text-white">★</span>
               </div>
               <div className="text-left">
-                <div className="font-semibold text-white">
+                <div className="font-semibold break-words hyphens-none text-white">
                   Trusted by Traders
                 </div>
-                <div className="text-sm text-gray-300">
+                <div className="text-sm break-words hyphens-none text-gray-300">
                   Join thousands of successful traders
                 </div>
               </div>
@@ -389,7 +389,7 @@ export function HeroSection() {
       <div className="relative z-10 mx-auto max-w-7xl px-3 text-center sm:px-4 md:px-6 lg:px-8">
         <div className="animate-slide-up space-y-6 sm:space-y-8">
           {/* Main headline */}
-          <h1 className="font-display px-2 text-2xl leading-tight font-bold text-white sm:px-4 sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl">
+          <h1 className="font-display px-2 text-2xl leading-tight font-bold break-words hyphens-none text-white sm:px-4 sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl">
             Redefining Proprietary
             <br />
             <span className="text-brand-cyan animate-typing">
@@ -398,7 +398,7 @@ export function HeroSection() {
           </h1>
 
           {/* Subheadline */}
-          <p className="mx-auto max-w-4xl px-2 text-sm leading-relaxed text-gray-300 sm:px-4 sm:text-base md:text-lg lg:text-xl xl:text-2xl">
+          <p className="mx-auto max-w-4xl px-2 text-sm leading-relaxed break-words hyphens-none text-gray-300 sm:px-4 sm:text-base md:text-lg lg:text-xl xl:text-2xl">
             Two flexible funding models with extended evaluation periods,
             industry leading profit splits, and built-in brokerage support for
             seamless execution

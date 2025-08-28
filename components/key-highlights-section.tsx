@@ -64,17 +64,17 @@ const HighlightCard = memo(({ highlight }: { highlight: HighlightData }) => {
         </div>
 
         {/* Title */}
-        <h3 className="font-display mb-3 text-lg font-semibold text-white sm:mb-4 sm:text-xl">
+        <h3 className="font-display mb-3 text-lg font-semibold break-words hyphens-none text-white sm:mb-4 sm:text-xl">
           {highlight.title}
         </h3>
 
         {/* Main text */}
-        <div className="mb-2 text-lg leading-tight font-bold text-white sm:text-xl md:text-2xl">
+        <div className="mb-2 text-lg leading-tight font-bold break-words hyphens-none text-white sm:text-xl md:text-2xl">
           {highlight.mainText}
         </div>
 
         {/* Sub text */}
-        <p className="px-2 text-xs leading-relaxed text-gray-300 sm:text-sm">
+        <p className="px-2 text-xs leading-relaxed break-words hyphens-none text-gray-300 sm:text-sm">
           {highlight.subText}
         </p>
 
@@ -127,9 +127,9 @@ export function KeyHighlightsSection() {
           <h2 className="font-display mb-3 text-2xl leading-tight font-bold text-white sm:mb-4 sm:text-3xl md:text-4xl lg:text-5xl">
             Why Choose <span className="text-brand-cyan">FundedPro</span>?
           </h2>
-          <p className="mx-auto max-w-xs px-2 text-xs leading-relaxed text-gray-300 sm:max-w-lg sm:px-4 sm:text-sm md:max-w-3xl md:text-base lg:max-w-4xl lg:text-lg xl:text-xl">
-            We're revolutionizing prop trading with trader-friendly policies and
-            industry-leading benefits
+          <p className="mx-auto max-w-xs px-2 text-xs leading-relaxed break-words hyphens-none text-gray-300 sm:max-w-lg sm:px-4 sm:text-sm md:max-w-3xl md:text-base lg:max-w-4xl lg:text-lg xl:text-xl">
+            We're revolutionizing prop trading with trader friendly policies and
+            industry leading benefits
           </p>
         </div>
 

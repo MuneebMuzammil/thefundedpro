@@ -211,14 +211,15 @@ export default function PrivacyPolicy() {
 
           {/* Privacy Content */}
           <div className="rounded-2xl border border-white/10 bg-white/5 p-6 shadow-2xl backdrop-blur-md sm:p-8 lg:p-12">
-            <div className="prose prose-invert max-w-none">
-              <div className="space-y-6 text-sm leading-relaxed text-gray-300 sm:text-base">
+            <div className="prose prose-invert max-w-none [&_li]:break-words [&_li]:hyphens-none [&_p]:break-words [&_p]:hyphens-none">
+              <div className="space-y-6 text-sm leading-relaxed break-words hyphens-none text-gray-300 sm:text-base">
                 {/* Introduction */}
                 <div>
                   <p className="mb-4">
                     FundedPro operates as a high-performance proprietary trading
-                    firm founded by Destiny Isibor, headquartered at Commercial
-                    Center, Level 2, Rodney Bay, St. Lucia.
+                    firm founded by Destiny Isibor, headquartered at Ground
+                    Floor The South Bay Rodney Village, Rodney Bay Gros-Islet,
+                    Saint Lucia, Laborie, St. Lucia.
                   </p>
                   <p className="mb-4">
                     We do not collect data to exploit. We collect it to protect,
@@ -424,7 +425,7 @@ export default function PrivacyPolicy() {
                   <div className="bg-brand-cyan/10 border-brand-cyan/20 mb-4 rounded-lg border p-4">
                     <p className="font-semibold text-white">
                       We do not store KYC data. It is processed and secured by
-                      Veriff, Sumsub, or equivalent — not us.
+                      Veriff, Sumsub, or equivalent not us.
                     </p>
                   </div>
 
@@ -505,7 +506,7 @@ export default function PrivacyPolicy() {
                   <div className="rounded-lg bg-white/10 p-4">
                     <p className="text-white">
                       We ensure all transfers comply with international
-                      standards. We protect your rights — even across borders.
+                      standards. We protect your rights even across borders.
                     </p>
                   </div>
                 </div>
@@ -560,7 +561,7 @@ export default function PrivacyPolicy() {
                   <h2 className="mb-4 text-xl font-bold text-white sm:text-2xl">
                     8. YOUR RIGHTS
                   </h2>
-                  <p className="mb-4">You have full control — within reason.</p>
+                  <p className="mb-4">You have full control within reason.</p>
 
                   <div className="mb-4 rounded-lg bg-white/10 p-4">
                     <p className="mb-4 font-semibold text-white">You can:</p>
@@ -641,7 +642,7 @@ export default function PrivacyPolicy() {
                   <div className="bg-brand-cyan/10 border-brand-cyan/20 rounded-lg border p-4">
                     <p className="text-white">
                       You have the right to contest any automated outcome. We
-                      will review it — objectively.
+                      will review it objectively.
                     </p>
                   </div>
                 </div>
@@ -724,7 +725,7 @@ export default function PrivacyPolicy() {
                   </h2>
                   <p className="mb-4">
                     This Policy is governed by the laws of St. Lucia. Disputes
-                    resolved exclusively in Rodney Bay, St. Lucia.
+                    resolved exclusively in Rodney Bay Gros-Islet, Saint Lucia.
                   </p>
 
                   <div className="mb-4 rounded-lg bg-white/10 p-4">
@@ -745,6 +746,28 @@ export default function PrivacyPolicy() {
                   </div>
                 </div>
 
+                {/* Prohibited Jurisdictions */}
+                <div>
+                  <h2 className="mb-4 text-xl font-bold text-white sm:text-2xl">
+                    PROHIBITED JURISDICTIONS
+                  </h2>
+                  <p className="mb-4">Our services are not available in:</p>
+                  <ul className="ml-4 list-inside list-disc space-y-2">
+                    <li>
+                      Australia, USA, Brazil, Curacao, Indonesia, Saint
+                      Eustatius, Tahiti, Saipan, Turkey, Guinea Bissau, Japan,
+                      Bonaire, East Timor, Liberia, Micronesia, Northern Marina
+                      Island, Jan Mayen, South Sudan, Svalbard and all other
+                      restricted countries
+                    </li>
+                  </ul>
+                  <p className="mt-4">
+                    We do not provide services in any country or jurisdiction
+                    where their distribution or use would be against local laws
+                    or regulations.
+                  </p>
+                </div>
+
                 {/* Section 13 */}
                 <div>
                   <h2 className="mb-4 text-xl font-bold text-white sm:text-2xl">
@@ -756,7 +779,7 @@ export default function PrivacyPolicy() {
                         FundedPro does not manipulate. It filters.
                       </p>
                       <p>
-                        We collect data not to control you — but to verify
+                        We collect data not to control you but to verify
                         integrity.
                       </p>
                       <p>To ensure fairness. To reward discipline.</p>

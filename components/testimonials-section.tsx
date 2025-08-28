@@ -17,7 +17,7 @@ const TESTIMONIALS: Testimonial[] = [
     name: 'Sarah M.',
     role: 'Professional Trader',
     content:
-      'The 100-day evaluation period gave me the confidence to develop my strategy properly. The profit splits are incredible!',
+      'The unlimited days evaluation period gave me the confidence to develop my strategy properly. The profit splits are incredible!',
     rating: 5,
   },
   {
@@ -130,17 +130,17 @@ export function TestimonialsSection() {
       </div>
 
       <div className="text-center">
-        <p className="mb-8 text-lg leading-relaxed text-white italic md:text-xl">
+        <p className="mb-8 text-lg leading-relaxed break-words hyphens-none text-white italic md:text-xl">
           "{currentTestimonial.content}"
         </p>
 
         {renderStars(currentTestimonial.rating, 'md')}
 
         <div className="mt-6 space-y-2">
-          <h4 className="text-xl font-semibold text-white">
+          <h4 className="text-xl font-semibold break-words hyphens-none text-white">
             {currentTestimonial.name}
           </h4>
-          <p className="text-brand-cyan font-medium">
+          <p className="text-brand-cyan font-medium break-words hyphens-none">
             {currentTestimonial.role}
           </p>
         </div>
@@ -192,12 +192,16 @@ export function TestimonialsSection() {
           className="rounded-xl border border-white/10 bg-white/5 p-6 backdrop-blur-md transition-all duration-300 hover:scale-105 hover:border-white/20"
         >
           {renderStars(testimonial.rating, 'sm')}
-          <p className="mt-4 mb-4 line-clamp-3 text-sm text-gray-300">
+          <p className="mt-4 mb-4 line-clamp-3 text-sm break-words hyphens-none text-gray-300">
             "{testimonial.content}"
           </p>
           <div className="text-sm">
-            <div className="font-semibold text-white">{testimonial.name}</div>
-            <div className="text-brand-cyan">{testimonial.role}</div>
+            <div className="font-semibold break-words hyphens-none text-white">
+              {testimonial.name}
+            </div>
+            <div className="text-brand-cyan break-words hyphens-none">
+              {testimonial.role}
+            </div>
           </div>
         </div>
       ))}
@@ -223,10 +227,10 @@ export function TestimonialsSection() {
       <div className="mx-auto max-w-7xl">
         {/* Section Header */}
         <div className="mb-16 text-center">
-          <h2 className="font-display mb-4 text-4xl font-bold text-white md:text-5xl">
+          <h2 className="font-display mb-4 text-4xl font-bold break-words hyphens-none text-white md:text-5xl">
             What Our <span className="text-brand-cyan">Traders Say</span>
           </h2>
-          <p className="mx-auto max-w-xs px-2 text-sm leading-relaxed text-gray-300 sm:max-w-md sm:px-4 sm:text-base md:max-w-2xl md:text-lg">
+          <p className="mx-auto max-w-xs px-2 text-sm leading-relaxed break-words hyphens-none text-gray-300 sm:max-w-md sm:px-4 sm:text-base md:max-w-2xl md:text-lg">
             Don't just take our word for it. Here's what successful traders are
             saying about FundedPro.
           </p>

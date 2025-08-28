@@ -211,26 +211,26 @@ export default function TermsOfServicePage() {
 
           {/* Terms Content */}
           <div className="rounded-2xl border border-white/10 bg-white/5 p-6 shadow-2xl backdrop-blur-md sm:p-8 lg:p-12">
-            <div className="prose prose-invert max-w-none">
-              <div className="space-y-6 text-sm leading-relaxed text-gray-300 sm:text-base">
+            <div className="prose prose-invert max-w-none [&_li]:break-words [&_li]:hyphens-none [&_p]:break-words [&_p]:hyphens-none">
+              <div className="space-y-6 text-sm leading-relaxed break-words hyphens-none text-gray-300 sm:text-base">
                 {/* Introduction */}
                 <div>
-                  <p className="mb-4">
+                  <p className="mb-4 break-words hyphens-none">
                     FundedPro is a performance-based capital allocation firm
                     founded by Destiny Isibor, operating globally from Rodney
                     Bay, St. Lucia.
                   </p>
-                  <p className="mb-4">
+                  <p className="mb-4 break-words hyphens-none">
                     Our infrastructure is powered by advanced trading systems,
                     and financial operations are managed through regulated
                     channels.
                   </p>
-                  <p className="mb-4">
+                  <p className="mb-4 break-words hyphens-none">
                     These Terms govern your access to our evaluation challenges,
                     simulated trading accounts, and capital funding services
                     (collectively, the "Services").
                   </p>
-                  <p className="font-semibold text-white">
+                  <p className="font-semibold break-words hyphens-none text-white">
                     By registering, funding, or trading with us, you irrevocably
                     accept these Terms. There is no appeal. No exception. No
                     ambiguity.
@@ -247,13 +247,16 @@ export default function TermsOfServicePage() {
                     <li>At least 18 years of age</li>
                     <li>Legally permitted to use our Services</li>
                     <li>
-                      Not a resident of USA, Bangladesh, Russia, Iran, North
-                      Korea, or any FATF-restricted jurisdiction
+                      Not a resident of Australia, USA, Brazil, Curacao,
+                      Indonesia, Saint Eustatius, Tahiti, Saipan, Turkey,
+                      Guinea-Bissau, Japan, Bonaire, East Timor, Liberia,
+                      Micronesia, Northern Marina Island, Jan Mayen, South
+                      Sudan, Svalbard or any other restricted countries
                     </li>
                   </ul>
                   <p className="mt-4">
                     We do not operate for the unqualified. Your participation is
-                    a privilege — not a right.
+                    a privilege, not a right.
                   </p>
                 </div>
 
@@ -262,13 +265,12 @@ export default function TermsOfServicePage() {
                   <h2 className="mb-4 text-xl font-bold text-white sm:text-2xl">
                     2. EVALUATION MODELS
                   </h2>
-                  <p className="mb-4">Capital is earned — not given.</p>
+                  <p className="mb-4">Capital is earned, not given.</p>
                   <p className="mb-4">Available tracks:</p>
                   <ul className="mb-4 ml-4 list-inside list-disc space-y-2">
-                    <li>Stellar 2-Step Challenge</li>
+                    <li>FundedPro 2-Step Challenge</li>
                     <li>Express Challenge</li>
-                    <li>Stellar Lite</li>
-                    <li>Instant Funded Account</li>
+                    <li>FundedPro Lite</li>
                   </ul>
                   <p className="mb-4">
                     Rules are defined in our FAQ/Rules section and are binding
@@ -276,7 +278,7 @@ export default function TermsOfServicePage() {
                     terms during their validity.
                   </p>
                   <p className="font-semibold text-white">
-                    Pass the test — or be replaced.
+                    Pass the test, or be replaced.
                   </p>
                 </div>
 
@@ -293,12 +295,12 @@ export default function TermsOfServicePage() {
                   </p>
                   <ul className="ml-4 list-inside list-disc space-y-2">
                     <li>Exceeding daily (5%) or total (10%) loss limits</li>
-                    <li>Cross-account hedging (on or off-platform)</li>
+                    <li>Cross-account hedging (on or off platform)</li>
                     <li>
                       Using bots, AI, scripts, or automated trading systems
                     </li>
                     <li>
-                      Arbitrage of any kind — latency, statistical, triangular
+                      Arbitrage of any kind, latency, statistical, triangular
                     </li>
                     <li>
                       Exploiting price delays, data feed errors, or system bugs
@@ -348,7 +350,7 @@ export default function TermsOfServicePage() {
                     <li>KYC verification required before first payout</li>
                   </ul>
                   <p className="mt-4">
-                    You trade. We fund. You profit — if you follow the rules.
+                    You trade. We fund. You profit, if you follow the rules.
                   </p>
                 </div>
 
@@ -369,7 +371,7 @@ export default function TermsOfServicePage() {
                     <li>Inactive accounts (30+ days) are suspended</li>
                   </ul>
                   <p className="mt-4">
-                    Your fee covers data, infrastructure, and access — not
+                    Your fee covers data, infrastructure, and access, not
                     guarantees.
                   </p>
                 </div>
@@ -437,7 +439,7 @@ export default function TermsOfServicePage() {
                     9. INTELLECTUAL PROPERTY
                   </h2>
                   <p className="mb-4">
-                    Everything — platform, rules, systems, branding — is our
+                    Everything platform, rules, systems, branding is our
                     exclusive property.
                   </p>
                   <p className="mb-4">You will not:</p>
@@ -466,8 +468,7 @@ export default function TermsOfServicePage() {
                     <li>Indirect or consequential damages</li>
                   </ul>
                   <p className="mt-4">
-                    You assume full risk. We provide opportunity — not
-                    insurance.
+                    You assume full risk. We provide opportunity not insurance.
                   </p>
                 </div>
 
@@ -512,8 +513,9 @@ export default function TermsOfServicePage() {
                       <strong>Email:</strong> support@fundedpro.com
                     </p>
                     <p>
-                      <strong>Address:</strong> Commercial Center, Level 2,
-                      Rodney Bay, St. Lucia
+                      <strong>Address:</strong> Ground Floor The South Bay
+                      Rodney Village, Rodney Bay Gros-Islet, Saint Lucia,
+                      Laborie, St. Lucia
                     </p>
                   </div>
                 </div>
@@ -526,13 +528,17 @@ export default function TermsOfServicePage() {
                   <p className="mb-4">Our services are not available in:</p>
                   <ul className="ml-4 list-inside list-disc space-y-2">
                     <li>
-                      USA, Bangladesh, Russia, Iran, North Korea, Syria, Sudan,
-                      Cuba, Venezuela, Afghanistan, Belarus, Myanmar, Lebanon,
-                      Libya, Somalia, Yemen, Zimbabwe
+                      Australia, USA, Brazil, Curacao, Indonesia, Saint
+                      Eustatius, Tahiti, Saipan, Turkey, Guinea Bissau, Japan,
+                      Bonaire, East Timor, Liberia, Micronesia, Northern Marina
+                      Island, Jan Mayen, South Sudan, Svalbard and all other
+                      restricted countries
                     </li>
                   </ul>
                   <p className="mt-4">
-                    We comply with OFAC, FATF, and global AML standards.
+                    We do not provide services in any country or jurisdiction
+                    where their distribution or use would be against local laws
+                    or regulations.
                   </p>
                 </div>
 
@@ -544,7 +550,7 @@ export default function TermsOfServicePage() {
                     We exist to identify the disciplined, the skilled, and the
                     relentless.
                     <br />
-                    If you follow the rules, we reward you — massively.
+                    If you follow the rules, we reward you massively.
                     <br />
                     If you test the boundaries, you are gone.
                     <br />
